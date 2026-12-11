@@ -2,6 +2,7 @@ package io.github.hello09x.fakeplayer.core.util;
 
 import io.github.hello09x.fakeplayer.core.platform.FoliaCompatibility;
 import org.bukkit.Bukkit;
+import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 
@@ -11,6 +12,11 @@ import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.mockStatic;
 
 class VersionUtilsTest {
+    @Test
+    void folia264AdapterIsNotYetSupported() {
+        assertThrows(IllegalStateException.class, () -> FoliaCompatibility.adapterClass("26.4"));
+    }
+
     @ParameterizedTest
     @CsvSource({
             "26.2,26.2.build.7-beta,26_2",

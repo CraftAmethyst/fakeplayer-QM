@@ -1,6 +1,6 @@
 # FakePlayer - 假人插件
 
-**版本：0.4.3-pre**
+**版本：0.4.3**
 
 由 CraftAmethyst 维护的一个 FakePlayer 的分叉
 
@@ -12,11 +12,11 @@
 
 | 服务端核心 | Minecraft 版本 | 支持状态 |
 | --- | --- | --- |
-| Paper | 1.20.x、1.21.x、26.1.x、26.2、26.3 | 正式支持 |
-| Purpur | 1.20.x、1.21.x、26.1.x、26.2、26.3 | 正式支持 |
+| Paper | 1.20.x、1.21.x、26.1.x、26.2、26.3、26.4 | 正式支持 |
+| Purpur | 1.20.x、1.21.x、26.1.x、26.2、26.3、26.4 | 正式支持 |
 | Folia | 1.21.4、1.21.5、1.21.6、1.21.8、1.21.11、26.1.x、26.2、26.3 | 实验性支持 |
 
-Minecraft 1.20.x 至 26.1.x 使用 Java 21；Minecraft 26.2 和 26.3 使用 Java 25。
+Minecraft 1.20.x 至 26.1.x 使用 Java 21；Minecraft 26.2、26.3 和 26.4 使用 Java 25。
 
 ## 对比原项目，我们有：
 
@@ -33,7 +33,7 @@ Minecraft 1.20.x 至 26.1.x 使用 Java 21；Minecraft 26.2 和 26.3 使用 Java
 
 ## 前置插件:
 
-- [CommandAPI](https://commandapi.jorel.dev)（Minecraft 26.2 和 26.3 需要 12.0.0 或更高版本）
+- [CommandAPI](https://commandapi.jorel.dev)（Minecraft 26.2 需要 12.0.0 或更高版本；Minecraft 26.3 和 26.4 需要 12.1.0 或更高版本）
 
 ## 配置文件
 

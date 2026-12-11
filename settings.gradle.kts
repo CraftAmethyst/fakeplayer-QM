@@ -30,6 +30,7 @@ include(
     ":fakeplayer-v26_1",
     ":fakeplayer-v26_2",
     ":fakeplayer-v26_3",
+    ":fakeplayer-v26_4",
 )
 
 file("versions").listFiles()

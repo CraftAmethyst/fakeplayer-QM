@@ -13,6 +13,7 @@ plugins {
 val bundleVersion = when (project.name) {
     "fakeplayer-v26_2" -> "26.2.build.111-stable"
     "fakeplayer-v26_3" -> "26.3.build.49-alpha"
+    "fakeplayer-v26_4" -> "26.4.build.61-alpha"
     else -> error("Unsupported Paperweight module: ${project.name}")
 }
 

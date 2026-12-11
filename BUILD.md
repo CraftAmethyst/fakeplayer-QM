@@ -3,11 +3,11 @@
 ## Prerequisites
 
 - JDK 21 (required to run Gradle for this project)
-- JDK 25 (required as a Gradle toolchain for Minecraft 26.1.x, 26.2, and 26.3 support)
+- JDK 25 (required as a Gradle toolchain for Minecraft 26.1.x, 26.2, 26.3, and 26.4 support)
 - Git
 - Internet access for Gradle dependency resolution
 
-> Most modules compile with JDK 21. The 26.1.x, 26.2, and 26.3 NMS modules use a JDK 25 toolchain while still emitting Java 21 bytecode. Minecraft 26.2 and 26.3 servers themselves require Java 25.
+> Most modules compile with JDK 21. The 26.1.x, 26.2, 26.3, and 26.4 NMS modules use a JDK 25 toolchain while still emitting Java 21 bytecode. Minecraft 26.2, 26.3, and 26.4 servers themselves require Java 25.
 
 ## Setup
 
@@ -15,7 +15,7 @@
 2) Set the Gradle JVM to JDK 21 (IntelliJ: Settings -> Build Tools -> Gradle -> Gradle JVM).  
 3) If you build from CLI, ensure `JAVA_HOME` points to JDK 21 or newer and that a JDK 25 toolchain is installed.
 
-The wrapper uses Gradle 9.4.1. Minecraft 26.2 is compiled against the Paper `26.2.build.111-stable` development bundle, and Minecraft 26.3 against `26.3.build.49-alpha`, through Paperweight.
+The wrapper uses Gradle 9.4.1. Minecraft 26.2 is compiled against the Paper `26.2.build.111-stable` development bundle, Minecraft 26.3 against `26.3.build.49-alpha`, and Minecraft 26.4 against `26.4.build.61-alpha`, through Paperweight.
 
 ## Project layout
 
@@ -54,7 +54,7 @@ The API endpoint is:
 https://mcjars.app/api/v3/builds/types/SPIGOT/versions/<mcVersion>/latest?fields=installation
 ```
 
-Paper 26.2 and 26.3 modules continue to use their Paperweight development bundles and do not download a Spigot jar.
+Paper 26.2, 26.3, and 26.4 modules use their Paperweight development bundles and do not download a Spigot jar.
 
 ## Optional: copy to local test servers
 
