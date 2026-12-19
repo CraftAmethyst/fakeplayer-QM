@@ -14,7 +14,7 @@ import java.util.Set;
 
 public class NMSBridgeImpl implements NMSBridge {
 
-    private final static Set<String> SUPPORTS = Set.of("26.4");
+    private final static Set<String> SUPPORTS = Set.of("26.4", "26.4.1");
 
     @Override
     public @NotNull NMSEntity fromEntity(@NotNull Entity entity) {

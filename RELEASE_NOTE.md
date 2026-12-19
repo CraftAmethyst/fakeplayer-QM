@@ -1,32 +1,30 @@
-# Fakeplayer 0.4.3
+# Fakeplayer 0.4.4
 
 ## Highlights
 
-- Paper and Purpur 26.4 support.
-- Paginated fake-player management GUI.
-- OpenInv inventory integration.
+- Added Paper and Purpur 26.4.1 support.
+- Minecraft 1.20.x is no longer supported; the minimum supported Minecraft version is 1.21.
 
 ## Changes
 
-- Added Minecraft 26.4 support for Paper and Purpur. Folia 26.4 is not supported yet; support for the listed Folia versions remains experimental.
-- Added a paginated chest GUI for `/fp list`. Selecting a fake player opens its settings, with controls shown according to the viewer's permissions. The GUI also offers quick access to inventory, status, and teleport actions, and asks for confirmation before removing a fake player. Console output remains text-based.
-- Fixed GUI titles, item names, and lore to render in the viewer's locale.
-- When `invsee-implement` is `AUTO` and OpenInv is enabled, fake-player inventories now open through OpenInv. The built-in editor remains the fallback; `SIMPLE` remains available as an explicit setting.
+- Added a compatibility bridge for Paper 26.4.1 while retaining support for 26.4.
+- Removed the Minecraft 1.20.x implementation modules and their build, packaging, and server-copy configuration.
 
 <details>
 <summary>中文发布说明</summary>
 
 ## 亮点
 
-- 支持 Paper 和 Purpur 26.4。
-- 新增假人分页管理界面。
-- 集成 OpenInv 背包查看。
+- 新增 Paper 和 Purpur 26.4.1 支持。
+- 不再支持 Minecraft 1.20.x；最低支持版本为 Minecraft 1.21。
 
 ## 更新内容
 
-- 增加 Minecraft 26.4 对 Paper 和 Purpur 的支持。暂不支持 Folia 26.4；列表中的其他 Folia 版本仍为实验性支持。
-- `/fp list` 改为分页箱子 GUI。点击假人图标可打开设置页，并根据查看者权限显示可用操作。GUI 也增加了背包、状态和传送快捷入口，移除假人前需要二次确认；控制台仍显示文本列表。
-- 修复 GUI 标题、物品名称和描述直接显示翻译键的问题，现在会按查看者语言渲染。
-- `invsee-implement` 为 `AUTO` 且 OpenInv 已启用时，假人背包会通过 OpenInv 打开。不可用时回退到内置编辑器；也可以显式设置为 `SIMPLE`。
+- 新增 Paper 26.4.1 兼容桥接，同时保留 26.4 支持。
+- 移除 Minecraft 1.20.x 实现模块及对应的构建、打包和服务器复制配置。
 
 </details>
+
+## Full Changelog
+
+[0.4.3...0.4.4](https://github.com/CraftAmethyst/fakeplayer-QM/compare/0.4.3...0.4.4)

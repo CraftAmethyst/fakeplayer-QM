@@ -9,10 +9,6 @@ io-papermc-paper-api = "1.21.7-R0.1-SNAPSHOT"
 org-projectlombok = "1.18.46"
 openinv = "5.3.0"
 placeholderapi = "2.11.7"
-org-spigotmc-spigot-v1-20-1 = "1.20.1-R0.1-SNAPSHOT"
-org-spigotmc-spigot-v1-20-2 = "1.20.2-R0.1-SNAPSHOT"
-org-spigotmc-spigot-v1-20-4 = "1.20.4-R0.1-SNAPSHOT"
-org-spigotmc-spigot-v1-20-6 = "1.20.6-R0.1-SNAPSHOT"
 org-spigotmc-spigot-v1-21 = "1.21-R0.1-SNAPSHOT"
 org-spigotmc-spigot-v1-21-1 = "1.21.1-R0.1-SNAPSHOT"
 org-spigotmc-spigot-v1-21-3 = "1.21.3-R0.1-SNAPSHOT"
@@ -36,10 +32,6 @@ io-papermc-paper-paper-api = { module = "io.papermc.paper:paper-api", version.re
 openinv-openinv = { module = "com.github.jikoo:OpenInv", version.ref = "openinv" }
 org-projectlombok-lombok = { module = "org.projectlombok:lombok", version.ref = "org-projectlombok" }
 placeholderapi-placeholderapi = { module = "me.clip:placeholderapi", version.ref = "placeholderapi" }
-org-spigotmc-spigot-v1-20-1 = { module = "org.spigotmc:spigot", version.ref = "org-spigotmc-spigot-v1-20-1" }
-org-spigotmc-spigot-v1-20-2 = { module = "org.spigotmc:spigot", version.ref = "org-spigotmc-spigot-v1-20-2" }
-org-spigotmc-spigot-v1-20-4 = { module = "org.spigotmc:spigot", version.ref = "org-spigotmc-spigot-v1-20-4" }
-org-spigotmc-spigot-v1-20-6 = { module = "org.spigotmc:spigot", version.ref = "org-spigotmc-spigot-v1-20-6" }
 org-spigotmc-spigot-v1-21 = { module = "org.spigotmc:spigot", version.ref = "org-spigotmc-spigot-v1-21" }
 org-spigotmc-spigot-v1-21-1 = { module = "org.spigotmc:spigot", version.ref = "org-spigotmc-spigot-v1-21-1" }
 org-spigotmc-spigot-v1-21-3 = { module = "org.spigotmc:spigot", version.ref = "org-spigotmc-spigot-v1-21-3" }

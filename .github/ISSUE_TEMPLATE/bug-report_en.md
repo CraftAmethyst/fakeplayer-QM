@@ -18,7 +18,7 @@ Steps to reproduce the behavior:
 4. ...
 
 **Server information**
- - Software: [e.g. Purpur 1.20.1]
+ - Software: [e.g. Paper 1.21.1]
  - Java: [e.g. 21]
  - Fakeplayer Version: [e.g. 0.3.1]
 

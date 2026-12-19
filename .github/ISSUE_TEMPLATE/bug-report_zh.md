@@ -20,7 +20,7 @@ assignees: ''
 4. ...
 
 **服务器信息**
- - 核心: [e.g. Purpur 1.20.1]
+ - 核心: [e.g. Paper 1.21.1]
  - Java: [e.g. 21]
  - Fakeplayer 版本: [e.g. 0.3.1]
 
